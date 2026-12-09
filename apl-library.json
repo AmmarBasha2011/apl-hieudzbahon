@@ -1,20 +1,20 @@
 {
-  "name": "hieudzbahon",
-  "package": "hieudzbahon",
-  "version": "1.0.0",
-  "title": "مكتبة hieudzbahon — مكتبة hieudz للغة APL للغة APL",
-  "description": "مكتبة hieudz للغة APL. كلمات عربية للغة APL تلف حزمة hieudz.",
-  "entry": "hieudzbahon_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hieudzbahon"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hieudzbahon"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hieudzbahon"
+ "name": "hieudzbahon",
+ "package": "hieudzbahon",
+ "version": "1.0.0",
+ "title": "مكتبة hieudzbahon للغة APL",
+ "description": "مكتبة hieudz للغة APL. كلمات عربية للغة APL تلف حزمة hieudz.",
+ "entry": "hieudzbahon_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hieudzbahon"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hieudzbahon"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hieudzbahon"
 }
